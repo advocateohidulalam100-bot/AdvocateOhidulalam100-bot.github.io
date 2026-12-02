@@ -1,0 +1,1 @@
+Extract this ZIP into a new folder. Open that folder in VS Code, then right-click index.html and choose Open with Live Server. Stop the previous Live Server first. Keep portrait.jpg and professional-profile.txt beside index.html. Review all information before publishing. Contact details and full CV are withheld pending approval.
